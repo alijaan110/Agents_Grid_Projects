@@ -1,0 +1,21 @@
+# Core AI/ML Libraries
+openai>=1.50.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# Data Validation & Modeling
+pydantic>=2.0.0
+
+# Embeddings & Similarity
+sentence-transformers>=3.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Development - Use Colab's pre-installed versions
+# jupyter>=1.0.0                # Already in Colab
+# ipykernel>=6.25.0            # Already in Colab
+# notebook>=7.0.0              # Already in Colab

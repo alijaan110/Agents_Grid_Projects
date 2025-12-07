@@ -1,0 +1,259 @@
+{
+  "candidate": {
+    "name": "ALI AHMAD JAN",
+    "email": "aliahmadjan.ai@gmail.com",
+    "phone": "+923129348141",
+    "location": "Islamabad, Pakistan",
+    "linkedin": "/linkedinAli Jaan",
+    "github": "/githubalijaan110",
+    "total_experience_years": 2.0,
+    "summary": "AI Engineer | Data Scientist | GenAI Enthusiast",
+    "skills": [
+      "Python Programming",
+      "Data Science",
+      "Artificial Intelligence",
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Machine Learning",
+      "Data Visualization",
+      "Data Mining",
+      "Data Preprocessing",
+      "Deep Learning",
+      "Neural Network",
+      "NLP",
+      "LLMs",
+      "Computer Vision",
+      "Object Detection",
+      "Generative AI",
+      "MS-Azure",
+      "RAG",
+      "Tableau",
+      "Keras",
+      "Pytorch",
+      "Tensorflow",
+      "Scikit-learn",
+      "Numpy",
+      "Pandas",
+      "Agentic AI"
+    ],
+    "tools_and_technologies": [],
+    "education": [
+      {
+        "degree": "B.S in Mathematics",
+        "field_of_study": null,
+        "institution": "Federal Urdu University of Arts Science and Technology",
+        "start_year": 2016,
+        "end_year": 2020,
+        "gpa": null
+      }
+    ],
+    "experiences": [
+      {
+        "job_title": null,
+        "company": "Murabbi - National University of Science and technology(NUST)",
+        "start_date": "Jan/25",
+        "end_date": "Present",
+        "duration_years": null,
+        "responsibilities": [],
+        "location": "Islamabad"
+      },
+      {
+        "job_title": null,
+        "company": "TriMatrix Technologies",
+        "start_date": "Sep/24",
+        "end_date": "Jan/25",
+        "duration_years": null,
+        "responsibilities": [],
+        "location": "Gilgit Baltistan"
+      },
+      {
+        "job_title": null,
+        "company": "CodeWay",
+        "start_date": "July/2024",
+        "end_date": "Aug/2024",
+        "duration_years": null,
+        "responsibilities": [],
+        "location": "Remote"
+      },
+      {
+        "job_title": null,
+        "company": "Code Casa",
+        "start_date": "May/2024",
+        "end_date": "April/2024",
+        "duration_years": null,
+        "responsibilities": [],
+        "location": "Remote"
+      },
+      {
+        "job_title": null,
+        "company": "The Leaders Academy",
+        "start_date": "2021",
+        "end_date": "2023",
+        "duration_years": null,
+        "responsibilities": [],
+        "location": "Gilgit"
+      }
+    ],
+    "projects": [
+      {
+        "name": null,
+        "description": "Personally collected a dataset of over 4,000 questions and answers related to Gilgit-Baltistan in .jsonl format and aligned a fine-tuned LLAMA2-7b and Mistral-7b LLM models to develop a task-specific chatbot focused on tourism to exploring Gilgit-Baltistan.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Developed a multi-doc chatbot using Gemini Pro and LangChain for seamless interaction. Integrated LangChain to provide interconnected insights across documents.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Enhanced the chatbot’s functionality by applying LangChain for improved language processing, utilizing OpenAI tools for additional capabilities, and integrating RAG projects’ PDF content to expand the conversational knowledge base.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Fine-tuning the pre-trained Vision Transformer model google/vit-base-patch16-224-in21k on the Mahadih534/Chest CT-Scan images-Dataset for chest CT scan image classification.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Utilized multimodal models Phi-3 and LLaVA-7B to perform image-to-text extraction, accurately retrieving textual information such as tables and plain text from images for OCR-based data processing tasks.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Fine-tuned LLaMA-3.2-1B on the IMDb movie review dataset for binary sentiment classification, achieving 95 percent test accuracy.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      },
+      {
+        "name": null,
+        "description": "Executed an end-to-end object detection project by personally collecting a customized dataset across four classes, and employing the YOLO-v5 model for real-time, efficient, and accurate detection.",
+        "technologies": [],
+        "role": null,
+        "link": null
+      }
+    ],
+    "certifications": [
+      "High Impact Training Program in AI/Data Science - National University of Science and Technology(NUST)",
+      "Advance Diploma in Python Programming - Alison",
+      "Generative AI with LLMs - DeepLearning.AI, Coursera",
+      "Fundamentals Of Agents - Hugging Face",
+      "Essential Generative AI Training - Pak Angels",
+      "Large Language Model Operations-LLMOps - Udacity",
+      "Fundamentals of MCP - Hugging Face",
+      "Fundamentals of Machine Learning in Healthcare - Stanford University, Coursera",
+      "Introduction to Clinical Data - Stanford University, Coursera",
+      "Introduction to HealthCare - Stanford University, Coursera",
+      "Innovating with Google Cloud AI - Google Cloud"
+    ],
+    "languages": [],
+    "awards": []
+  },
+  "match_results": [
+    {
+      "job_id": "3",
+      "job_title": "Lead Machine Learning Engineer",
+      "company": "AI Innovations Lab",
+      "score_overall": 23.61,
+      "score_skills": 25.45,
+      "score_experience": 33.33,
+      "score_education": 0.0,
+      "score_keywords": 0.0,
+      "match_category": "Poor",
+      "top_matched_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "missing_critical_skills": [
+        "Machine Learning Pipelines",
+        "machine learning",
+        "data structures",
+        "deploying ML models",
+        "software engineering",
+        "MLOps",
+        "algorithms",
+        "Python",
+        "cloud platforms"
+      ],
+      "explanation": "### Overall Assessment\nThe candidate has a solid foundation in machine learning and data science, with relevant skills in Python programming and various advanced techniques. However, the low match score of 23.61% indicates significant gaps in essential skills required for the Lead Machine Learning Engineer position, particularly in practical deployment and software engineering.\n\n### Strengths\n1. **Strong Technical Skills**: The candidate possesses a robust skill set in machine learning, including supervised and unsupervised learning, deep learning, and NLP, which are critical for the role.\n2. **Relevant Educational Background**: A B.S. in Mathematics provides a strong analytical foundation, essential for understanding complex algorithms and data structures.\n3. **Diverse Experience**: Experience in various areas of AI, such as computer vision and data visualization, showcases versatility and adaptability in the field.\n\n### Gaps/Concerns\n1. **Low Match Score**: A match score of 23.61% suggests that the candidate lacks several key skills and experiences that are critical for the role.\n2. **Missing Skills in Deployment**: The absence of experience with machine learning pipelines and deploying ML models indicates a gap in practical application, which is crucial for a lead position.\n3. **Software Engineering Skills**: The lack of proficiency in data structures and software engineering may hinder the candidate's ability to collaborate effectively with engineering teams and implement scalable solutions.\n\n### Recommendations\n1. **Skill Development**: Enroll in courses or workshops focused on machine learning pipelines, model deployment, and software engineering principles to bridge the skill gaps.\n2. **Hands-On Projects**: Engage in personal or open-source projects that involve deploying machine learning models in real-world scenarios to gain practical experience.\n3. **Networking and Mentorship**: Connect with professionals in the field through networking events or platforms like LinkedIn to gain insights and mentorship on transitioning to a lead role.\n4. **Certifications**: Consider obtaining certifications in relevant technologies such as TensorFlow or PyTorch, which are specifically mentioned in the job description.\n5. **Tailor Resume and Applications**: Highlight any relevant projects or experiences that demonstrate the ability to work with machine learning pipelines and deployment in future applications.",
+      "recommendations": [
+        "Acquire these critical skills: Machine Learning Pipelines, machine learning, data structures",
+        "Highlight relevant project experience to strengthen experience match"
+      ]
+    },
+    {
+      "job_id": "1",
+      "job_title": "Senior Full-Stack Engineer",
+      "company": "InnovateTech Solutions",
+      "score_overall": 10.0,
+      "score_skills": 0.0,
+      "score_experience": 40.0,
+      "score_education": 0.0,
+      "score_keywords": 0.0,
+      "match_category": "Poor",
+      "top_matched_skills": [],
+      "missing_critical_skills": [
+        "microservices architecture",
+        "JavaScript",
+        "React",
+        "PostgreSQL",
+        "Node.js",
+        "Python",
+        "Amazon Web Services",
+        "Docker",
+        "Kubernetes"
+      ],
+      "explanation": "### Overall Assessment\nThe candidate has a strong foundation in data science and machine learning, but their experience and skill set do not align well with the requirements of a Senior Full-Stack Engineer position. The low match score of 10% indicates significant gaps in essential technical skills required for the role.\n\n### Strengths\n1. **Strong Analytical Background**: The candidate's B.S. in Mathematics provides a solid analytical foundation, which is beneficial for problem-solving in engineering tasks.\n2. **Proficiency in Advanced Technologies**: Skills in Python, machine learning, and data visualization demonstrate the candidate's capability to work with complex data-driven applications.\n3. **Experience with AI and NLP**: The candidate's knowledge in artificial intelligence and natural language processing could be an asset in projects that require innovative solutions.\n\n### Gaps/Concerns\n1. **Lack of Full-Stack Development Skills**: The candidate does not possess key skills such as JavaScript, React, or Node.js, which are critical for a full-stack engineering role.\n2. **Missing Experience in Microservices Architecture**: The absence of experience with microservices architecture is a significant gap, as it is often essential for modern web applications.\n3. **Limited Professional Experience**: With only 2 years of experience, the candidate may not have the depth of knowledge or leadership skills typically expected of a senior-level position.\n\n### Recommendations\n1. **Upskill in Required Technologies**: The candidate should take online courses or certifications in JavaScript, React, Node.js, and microservices architecture to build a more relevant skill set for full-stack development.\n2. **Gain Practical Experience**: Engage in personal or open-source projects that involve full-stack development to gain hands-on experience and demonstrate proficiency in the required technologies.\n3. **Network with Industry Professionals**: Attend meetups or join online communities focused on full-stack development to learn from others and gain insights into industry expectations.\n4. **Consider Entry-Level Positions**: Apply for junior or mid-level full-stack engineering roles to gain experience and gradually work towards more senior positions.\n5. **Tailor Resume and Portfolio**: Update the resume to highlight transferable skills and relevant projects, and create a portfolio showcasing any full-stack projects completed, even if they are self-initiated.",
+      "recommendations": [
+        "Acquire these critical skills: microservices architecture, JavaScript, React",
+        "Highlight relevant project experience to strengthen experience match"
+      ]
+    },
+    {
+      "job_id": "2",
+      "job_title": "Cloud Solutions Architect",
+      "company": "CloudNine Corp",
+      "score_overall": 9.45,
+      "score_skills": 5.33,
+      "score_experience": 25.0,
+      "score_education": 0.0,
+      "score_keywords": 0.0,
+      "match_category": "Poor",
+      "top_matched_skills": [
+        "Microsoft Azure"
+      ],
+      "missing_critical_skills": [
+        "networking",
+        "CloudFormation",
+        "Kubernetes",
+        "container orchestration",
+        "Terraform",
+        "microservices",
+        "Java",
+        "Go",
+        "security",
+        "Python"
+      ],
+      "explanation": "### Overall Assessment\nThe candidate has a strong foundation in data science and machine learning, which is valuable in a Cloud Solutions Architect role, especially in data-driven cloud applications. However, the low match score of 9.45% indicates significant gaps in essential cloud-specific skills, particularly in Microsoft Azure and cloud infrastructure management.\n\n### Strengths\n1. **Technical Proficiency**: The candidate possesses a robust skill set in Python programming and machine learning, which can be leveraged in developing cloud-based AI solutions.\n2. **Educational Background**: A B.S. in Mathematics provides a solid analytical foundation, essential for problem-solving in cloud architecture.\n3. **Diverse Skill Set**: Experience in various areas such as NLP, computer vision, and deep learning can enhance the candidate's ability to contribute to innovative cloud projects.\n\n### Gaps/Concerns\n1. **Cloud-Specific Skills**: The candidate lacks experience with critical cloud technologies such as Microsoft Azure, which is essential for the role.\n2. **Infrastructure Knowledge**: Missing skills in networking, CloudFormation, Kubernetes, and Terraform indicate a lack of understanding of cloud infrastructure and deployment processes.\n3. **Experience Level**: With only 2 years of experience, the candidate may not have sufficient exposure to the complexities of cloud architecture and management.\n\n### Recommendations\n1. **Skill Development**: Enroll in online courses or certifications focused on Microsoft Azure and cloud architecture to gain foundational knowledge and practical skills.\n2. **Hands-On Experience**: Seek internships or projects that involve cloud technologies, particularly those that utilize Azure, to build relevant experience.\n3. **Networking and Community Engagement**: Join cloud computing forums or local meetups to connect with professionals in the field and gain insights into industry practices.\n4. **Expand Knowledge in Infrastructure Tools**: Learn about container orchestration (Kubernetes), Infrastructure as Code (Terraform), and other relevant tools through tutorials or workshops.\n5. **Build a Portfolio**: Create a portfolio showcasing projects that integrate machine learning with cloud solutions, demonstrating the ability to apply existing skills in a cloud context.",
+      "recommendations": [
+        "Acquire these critical skills: networking, CloudFormation, Kubernetes",
+        "Highlight relevant project experience to strengthen experience match"
+      ]
+    }
+  ],
+  "total_jobs_analyzed": 3,
+  "analysis_timestamp": "2025-12-06T22:03:37.934873"
+}
