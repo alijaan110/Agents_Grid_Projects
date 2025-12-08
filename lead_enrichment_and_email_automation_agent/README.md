@@ -68,9 +68,9 @@ jupyter notebook
 ## 📁 Files
 
 ```
-lead-generation-agent/
-├── cell_1_install_dependencies.py    # Dependencies installation
-├── cell_2_lead_generation_pipeline.py # Complete pipeline (897 lines)
+lead_enrichment_and_email_automation_agent/
+├── lead_enrichment_and_email_automation_agent.ipynb
+ # Complete pipeline (897 lines)
 ├── requirements.txt                   # Package dependencies
 ├── sample_leads.csv                   # Example data
 ├── .env.example                       # API key template
@@ -162,15 +162,7 @@ nest-asyncio>=1.5.0
 - **Frameworks:** AIDA, PAS, BAB copywriting
 - **Features:** Tone calibration by seniority
 - **Output:** 125-175 word personalized emails
-
----
-
-## 💡 Customization
-
-### **For Your Product**
-
-Edit `cell_2_lead_generation_pipeline.py` at line ~720:
-
+  
 ```python
 # Add your product context
 Product: [YOUR PRODUCT]
@@ -203,14 +195,6 @@ See [TWO_CELL_GUIDE.md](TWO_CELL_GUIDE.md) for detailed customization guide.
 | "Invalid API key" | Check Secrets (Colab) or .env (Local) |
 | "No file uploaded" | Upload CSV/Excel/JSON when prompted |
 | "File not found" | Use full path: `/path/to/leads.csv` |
-
----
-
-## 📚 Documentation
-
-- **[TWO_CELL_GUIDE.md](TWO_CELL_GUIDE.md)** - Complete usage guide
-- **[PROMPTS_DOCUMENTATION.md](PROMPTS_DOCUMENTATION.md)** - AI prompts explained
-- **[GITHUB_DEPLOY.md](GITHUB_DEPLOY.md)** - Deployment instructions
 
 ---
 
@@ -288,15 +272,6 @@ See [TWO_CELL_GUIDE.md](TWO_CELL_GUIDE.md) for detailed customization guide.
 ## 📄 License
 
 MIT License - Free for commercial and personal use
-
----
-
-## 🎯 Quick Links
-
-- [Complete Usage Guide →](TWO_CELL_GUIDE.md)
-- [AI Prompts Explained →](PROMPTS_DOCUMENTATION.md)
-- [Deploy to GitHub →](GITHUB_DEPLOY.md)
-- [Example Output →](example_output.json)
 
 ---
 
