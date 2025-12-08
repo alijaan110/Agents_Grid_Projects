@@ -4,9 +4,6 @@
 
 Two separate cells with **ELITE-LEVEL AI PROMPTS** in every agent:
 
-1. **Cell 1:** `cell_1_install_dependencies.py` - Dependencies installation
-2. **Cell 2:** `cell_2_lead_generation_pipeline.py` - Complete pipeline with powerful prompts
-
 ---
 
 ## 📊 Elite Prompts Included
@@ -61,7 +58,7 @@ Two separate cells with **ELITE-LEVEL AI PROMPTS** in every agent:
 # STEP 3: Run Cell 2 (Pipeline)
 # ═══════════════════════════════════════════════
 # Create another cell
-# Copy-paste ALL content from cell_2_lead_generation_pipeline.py
+# Copy-paste ALL content from ead_enrichment_and_email_automation_agent.ipynb
 # Run cell (click ▶ button)
 
 # When prompted:
@@ -369,15 +366,6 @@ model="gpt-4o"  # Better quality, higher cost
 ✅ **File upload:** Interactive prompts for both environments  
 ✅ **Auto-detection:** Colab vs Local, API key sources  
 ✅ **Production quality:** Error handling, logging, validation  
-
-### **Key Improvements:**
-- ❌ Removed: Auto-installation in Cell 2
-- ❌ Removed: Auto-creation of sample data
-- ✅ Added: Separate dependency cell
-- ✅ Added: Elite prompts in all 4 agents
-- ✅ Added: File upload interface with prompts
-
----
 
 **🚀 Your pipeline is ready with the most powerful AI prompts!**
 
