@@ -1,0 +1,21 @@
+# Sales Reporting Agent - Dependencies
+
+# Core Dependencies
+pandas>=2.0.0
+matplotlib>=3.5.0
+openai>=1.0.0
+
+# Excel Support
+openpyxl>=3.0.0
+
+# For JSON handling (usually included with Python)
+# json - built-in
+
+# For date/time handling (usually included with Python)
+# datetime - built-in
+
+# Type hints support (Python 3.7+)
+typing-extensions>=4.0.0
+
+# Optional: For better performance with large datasets
+numpy>=1.23.0
