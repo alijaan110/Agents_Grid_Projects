@@ -1,0 +1,937 @@
+{
+  "metadata": {
+    "filename": "sample_ecommerce_data.csv",
+    "analyzed_date": "2025-12-15T14:14:02.569625",
+    "total_columns": 14,
+    "total_rows": 150,
+    "file_format": "csv"
+  },
+  "columns": [
+    {
+      "column_name": "order_id",
+      "friendly_name": "Order Identifier",
+      "data_type": "numeric",
+      "description": "The 'order_id' column uniquely identifies each order placed in the system. With a total of 150 unique values ranging from 10001 to 10150, this numeric identifier ensures that every order can be tracked and referenced without confusion.",
+      "business_meaning": "This data is crucial for managing customer orders, as it allows businesses to efficiently track order history, resolve customer inquiries, and analyze sales performance. By having a unique identifier for each order, businesses can ensure accurate reporting and inventory management.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 150,
+        "min": 10001.0,
+        "max": 10150.0,
+        "mean": 10075.5,
+        "median": 10075.5,
+        "std": 43.445367992456916,
+        "q25": 10038.25,
+        "q75": 10112.75,
+        "outlier_count": 0,
+        "outlier_percentage": 0.0
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 150,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        10001.0,
+        "10074",
+        "10019",
+        "10119",
+        "10079"
+      ],
+      "typical_use_cases": [
+        "Use case 1: Tracking the status of individual customer orders for timely updates.",
+        "Use case 2: Analyzing sales trends by correlating order IDs with product categories and quantities sold.",
+        "Use case 3: Resolving customer service issues by referencing specific orders for accurate information."
+      ],
+      "column_classification": "identifier",
+      "related_columns": [
+        "order_date",
+        "order_status"
+      ]
+    },
+    {
+      "column_name": "customer_id",
+      "friendly_name": "Customer Identifier",
+      "data_type": "categorical",
+      "description": "The customer_id column uniquely identifies each customer in the dataset. With 150 total entries and 42 unique customer IDs, this column helps track individual customer interactions and behaviors across various orders.",
+      "business_meaning": "Understanding customer IDs is crucial for analyzing customer loyalty and purchasing patterns. By linking customer IDs with order data, businesses can tailor marketing strategies, improve customer service, and enhance overall customer experience based on individual preferences.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 42,
+        "top_values": [
+          {
+            "value": "C128",
+            "count": 15,
+            "percentage": 10.0
+          },
+          {
+            "value": "C089",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "C156",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "C203",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "C174",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "C210",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "C267",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "C298",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "C045",
+            "count": 11,
+            "percentage": 7.333333333333333
+          },
+          {
+            "value": "C823",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          }
+        ],
+        "distribution_balance": "skewed"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 42,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "C128",
+        "C645",
+        "C267",
+        "C210",
+        "C298"
+      ],
+      "typical_use_cases": [
+        "Analyzing repeat purchase behavior by tracking how often individual customers place orders.",
+        "Segmenting customers based on their purchasing patterns to develop targeted marketing campaigns.",
+        "Identifying high-value customers by correlating customer IDs with total spending across multiple orders."
+      ],
+      "column_classification": "identifier",
+      "related_columns": [
+        "customer_email"
+      ]
+    },
+    {
+      "column_name": "order_date",
+      "friendly_name": "Order Date",
+      "data_type": "datetime",
+      "description": "The 'order_date' column records the date when each order was placed. It captures a range of dates from June 15, 2024, to September 20, 2024, with daily frequency, indicating that orders are consistently being placed throughout this period.",
+      "business_meaning": "Understanding the order date is crucial for analyzing sales trends, inventory management, and customer purchasing behavior. It helps businesses identify peak sales periods, forecast future demand, and optimize marketing strategies based on seasonal trends.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "min_date": "2024-06-15 00:00:00",
+        "max_date": "2024-09-20 00:00:00",
+        "date_range_days": 97,
+        "frequency": "daily"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 0,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "2024-06-15",
+        "2024-08-01",
+        "2024-06-25",
+        "2024-08-31",
+        "2024-08-04"
+      ],
+      "typical_use_cases": [
+        "Analyzing sales performance over time to identify peak sales periods.",
+        "Forecasting inventory needs based on historical order patterns.",
+        "Evaluating the effectiveness of marketing campaigns by correlating order dates with promotional activities."
+      ],
+      "column_classification": "timestamp",
+      "related_columns": [
+        "order_id",
+        "order_status"
+      ]
+    },
+    {
+      "column_name": "product_id",
+      "friendly_name": "Product Identifier",
+      "data_type": "categorical",
+      "description": "The 'product_id' column contains unique identifiers for each product sold, represented as categorical values. With 80 unique product IDs among 150 total entries, this column helps distinguish between different products in the dataset.",
+      "business_meaning": "Understanding product IDs is crucial for tracking sales performance and inventory management. This data allows businesses to analyze which products are selling well, manage stock levels effectively, and tailor marketing strategies based on product popularity.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 80,
+        "top_values": [
+          {
+            "value": "PROD-H234",
+            "count": 6,
+            "percentage": 4.0
+          },
+          {
+            "value": "PROD-E445",
+            "count": 4,
+            "percentage": 2.666666666666667
+          },
+          {
+            "value": "PROD-E389",
+            "count": 4,
+            "percentage": 2.666666666666667
+          },
+          {
+            "value": "PROD-E234",
+            "count": 4,
+            "percentage": 2.666666666666667
+          },
+          {
+            "value": "PROD-E312",
+            "count": 4,
+            "percentage": 2.666666666666667
+          },
+          {
+            "value": "PROD-S401",
+            "count": 3,
+            "percentage": 2.0
+          },
+          {
+            "value": "PROD-H312",
+            "count": 3,
+            "percentage": 2.0
+          },
+          {
+            "value": "PROD-C234",
+            "count": 3,
+            "percentage": 2.0
+          },
+          {
+            "value": "PROD-T312",
+            "count": 3,
+            "percentage": 2.0
+          },
+          {
+            "value": "PROD-S345",
+            "count": 3,
+            "percentage": 2.0
+          }
+        ],
+        "distribution_balance": "balanced"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 80,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "PROD-H234",
+        "PROD-E512",
+        "PROD-H087",
+        "PROD-B456",
+        "PROD-H567"
+      ],
+      "typical_use_cases": [
+        "Analyzing sales trends by product to identify top-selling items and optimize inventory.",
+        "Segmenting customer purchases by product to tailor marketing campaigns and promotions.",
+        "Cross-referencing product IDs with product categories to assess performance across different product lines."
+      ],
+      "column_classification": "identifier",
+      "related_columns": [
+        "product_category"
+      ]
+    },
+    {
+      "column_name": "product_category",
+      "friendly_name": "Product Category",
+      "data_type": "categorical",
+      "description": "This column categorizes products into distinct groups, such as Electronics, Clothing, and Home & Garden. With a total of 150 entries and no missing values, it provides a clear view of the types of products sold.",
+      "business_meaning": "Understanding product categories helps businesses analyze sales trends, inventory needs, and customer preferences. By knowing which categories perform best, companies can tailor their marketing strategies and optimize stock levels to meet demand.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 6,
+        "top_values": [
+          {
+            "value": "Electronics",
+            "count": 28,
+            "percentage": 18.666666666666668
+          },
+          {
+            "value": "Clothing",
+            "count": 26,
+            "percentage": 17.333333333333336
+          },
+          {
+            "value": "Home & Garden",
+            "count": 25,
+            "percentage": 16.666666666666664
+          },
+          {
+            "value": "Books",
+            "count": 24,
+            "percentage": 16.0
+          },
+          {
+            "value": "Sports & Outdoors",
+            "count": 24,
+            "percentage": 16.0
+          },
+          {
+            "value": "Toys & Games",
+            "count": 23,
+            "percentage": 15.333333333333332
+          }
+        ],
+        "distribution_balance": "balanced"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 6,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "Electronics",
+        "Electronics",
+        "Home & Garden",
+        "Books",
+        "Home & Garden"
+      ],
+      "typical_use_cases": [
+        "Analyzing sales performance by category to identify top-selling products and adjust marketing efforts accordingly.",
+        "Forecasting inventory needs based on the popularity of different product categories.",
+        "Segmenting customer behavior and preferences to create targeted promotions for specific product categories."
+      ],
+      "column_classification": "attribute",
+      "related_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "column_name": "quantity",
+      "friendly_name": "Quantity of Products Ordered",
+      "data_type": "numeric",
+      "description": "This column indicates the number of units ordered for each transaction. The values range from 1 to 6, with a mean order quantity of approximately 1.77, suggesting that most orders consist of one or two items.",
+      "business_meaning": "Understanding the quantity of products ordered helps businesses gauge customer purchasing behavior and inventory needs. It can inform stock management, promotional strategies, and sales forecasting, ensuring that supply aligns with demand.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 6,
+        "min": 1.0,
+        "max": 6.0,
+        "mean": 1.7666666666666666,
+        "median": 1.0,
+        "std": 1.0389505977278293,
+        "q25": 1.0,
+        "q75": 2.0,
+        "outlier_count": 11,
+        "outlier_percentage": 7.333333333333333
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 6,
+        "quality_score": 97.8
+      },
+      "sample_values": [
+        1.0,
+        "1",
+        "2",
+        "2",
+        "3"
+      ],
+      "typical_use_cases": [
+        "Analyzing average order size to optimize inventory levels and reduce stockouts.",
+        "Identifying trends in customer purchasing behavior to tailor marketing campaigns.",
+        "Evaluating the impact of discounts on order quantities to assess promotional effectiveness."
+      ],
+      "column_classification": "metric",
+      "related_columns": []
+    },
+    {
+      "column_name": "unit_price",
+      "friendly_name": "Unit Price",
+      "data_type": "numeric",
+      "description": "The unit price column represents the selling price of a single unit of a product. It ranges from $12.99 to $1299.99, with an average price of $196.94, indicating a diverse product offering.",
+      "business_meaning": "Understanding unit prices is crucial for pricing strategy and profitability analysis. It helps businesses assess product competitiveness, manage inventory effectively, and determine appropriate discount levels based on customer segments.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 53,
+        "min": 12.99,
+        "max": 1299.99,
+        "mean": 196.93679999999998,
+        "median": 84.99,
+        "std": 267.9763770023432,
+        "q25": 32.99,
+        "q75": 249.99,
+        "outlier_count": 13,
+        "outlier_percentage": 8.666666666666668
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 53,
+        "quality_score": 97.4
+      },
+      "sample_values": [
+        199.99,
+        "699.99",
+        "67.5",
+        "27.99",
+        "39.99"
+      ],
+      "typical_use_cases": [
+        "Analyzing pricing trends over time to adjust marketing strategies.",
+        "Calculating total revenue based on unit prices and quantities sold.",
+        "Evaluating the impact of discounts on sales performance."
+      ],
+      "column_classification": "metric",
+      "related_columns": []
+    },
+    {
+      "column_name": "total_amount",
+      "friendly_name": "Total Order Amount",
+      "data_type": "numeric",
+      "description": "The 'total_amount' column represents the total monetary value of each order placed, capturing the sum of all items purchased along with any applicable discounts. This column provides insight into the financial aspect of customer transactions, ranging from approximately $19.99 to $1299.99.",
+      "business_meaning": "Understanding the total order amount is crucial for evaluating sales performance, customer spending habits, and overall revenue generation. Businesses can leverage this data to identify high-value customers, analyze purchasing trends, and make informed decisions regarding pricing strategies and promotions.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 86,
+        "min": 19.99,
+        "max": 1299.99,
+        "mean": 240.01973333333336,
+        "median": 134.985,
+        "std": 272.3741545577873,
+        "q25": 76.095,
+        "q75": 299.99,
+        "outlier_count": 11,
+        "outlier_percentage": 7.333333333333333
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 86,
+        "quality_score": 97.8
+      },
+      "sample_values": [
+        499.99,
+        "699.99",
+        "135.0",
+        "55.98",
+        "119.97"
+      ],
+      "typical_use_cases": [
+        "Analyzing average order size to inform inventory management and stock levels.",
+        "Identifying top customers based on total spending to tailor marketing efforts.",
+        "Evaluating the impact of discounts on overall sales performance."
+      ],
+      "column_classification": "metric",
+      "related_columns": []
+    },
+    {
+      "column_name": "discount_applied",
+      "friendly_name": "Discount Applied",
+      "data_type": "boolean",
+      "description": "This column indicates whether a discount was applied to a specific order, with 'Y' representing a discount applied and 'N' indicating no discount. It provides a straightforward way to track promotional activities and their impact on sales.",
+      "business_meaning": "Understanding whether discounts are applied helps the business evaluate the effectiveness of marketing strategies and promotions. It can inform pricing strategies and customer engagement efforts by revealing how often discounts influence purchasing behavior.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 2,
+        "top_values": [
+          {
+            "value": "N",
+            "count": 113,
+            "percentage": 75.33333333333333
+          },
+          {
+            "value": "Y",
+            "count": 37,
+            "percentage": 24.666666666666668
+          }
+        ],
+        "distribution_balance": "balanced"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 2,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "N",
+        "N",
+        "Y",
+        "N",
+        "N"
+      ],
+      "typical_use_cases": [
+        "Analyzing sales performance during promotional periods to determine the impact of discounts on revenue.",
+        "Segmenting customers based on their responsiveness to discounts, which can enhance targeted marketing efforts.",
+        "Evaluating the effectiveness of different discount strategies by comparing orders with and without discounts."
+      ],
+      "column_classification": "attribute",
+      "related_columns": []
+    },
+    {
+      "column_name": "shipping_state",
+      "friendly_name": "Shipping State",
+      "data_type": "categorical",
+      "description": "The 'shipping_state' column indicates the U.S. state where an order is being shipped. It contains 150 entries with 41 unique states, reflecting the geographical distribution of customer orders.",
+      "business_meaning": "Understanding the shipping state is crucial for logistics and inventory management, as it helps identify regional demand patterns and optimize shipping routes. This data can also inform marketing strategies by targeting specific states with tailored promotions based on order volume.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 41,
+        "top_values": [
+          {
+            "value": "CA",
+            "count": 24,
+            "percentage": 16.0
+          },
+          {
+            "value": "NY",
+            "count": 15,
+            "percentage": 10.0
+          },
+          {
+            "value": "TX",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "FL",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "WA",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "IL",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "AZ",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "GA",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "KS",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "CT",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          }
+        ],
+        "distribution_balance": "skewed"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 41,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "CA",
+        "KY",
+        "AZ",
+        "CA",
+        "GA"
+      ],
+      "typical_use_cases": [
+        "Analyzing sales trends by state to identify high-demand regions for targeted marketing campaigns.",
+        "Optimizing shipping logistics by evaluating the most common shipping destinations.",
+        "Forecasting inventory needs based on regional order patterns to ensure timely fulfillment."
+      ],
+      "column_classification": "attribute",
+      "related_columns": []
+    },
+    {
+      "column_name": "customer_email",
+      "friendly_name": "Customer Email Address",
+      "data_type": "categorical",
+      "description": "This column contains the email addresses of customers who have placed orders. With 150 total entries and no missing values, it provides a reliable way to identify and communicate with customers.",
+      "business_meaning": "Customer email addresses are crucial for marketing and customer relationship management. They enable targeted communication, such as promotional offers and order updates, which can enhance customer engagement and retention.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 42,
+        "top_values": [
+          {
+            "value": "sarah.j@gmail.com",
+            "count": 15,
+            "percentage": 10.0
+          },
+          {
+            "value": "mike.wilson123@yahoo.com",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "emma.davis@outlook.com",
+            "count": 14,
+            "percentage": 9.333333333333334
+          },
+          {
+            "value": "chris.brown@email.com",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "jennifer.taylor@company.com",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "lisa.martinez@gmail.com",
+            "count": 13,
+            "percentage": 8.666666666666668
+          },
+          {
+            "value": "michael.garcia@email.com",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "barbara.rodriguez@gmail.com",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "john.smith@email.com",
+            "count": 11,
+            "percentage": 7.333333333333333
+          },
+          {
+            "value": "kevin.jackson@yahoo.com",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          }
+        ],
+        "distribution_balance": "skewed"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 42,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "sarah.j@gmail.com",
+        "steven.thompson@email.com",
+        "michael.garcia@email.com",
+        "lisa.martinez@gmail.com",
+        "barbara.rodriguez@gmail.com"
+      ],
+      "typical_use_cases": [
+        "Use case 1: Sending personalized marketing campaigns to engage customers based on their purchase history.",
+        "Use case 2: Notifying customers about order status updates or shipping information.",
+        "Use case 3: Analyzing customer behavior patterns to identify top customers and tailor services accordingly."
+      ],
+      "column_classification": "attribute",
+      "related_columns": [
+        "customer_id"
+      ]
+    },
+    {
+      "column_name": "payment_method",
+      "friendly_name": "Payment Method",
+      "data_type": "categorical",
+      "description": "This column indicates the method used by customers to complete their payments for orders. It includes three options: Credit Card, PayPal, and Debit Card, with Credit Card being the most common choice.",
+      "business_meaning": "Understanding payment methods is crucial for evaluating customer preferences and optimizing payment processing. This data can inform marketing strategies, enhance customer experience, and help in negotiating fees with payment processors based on usage patterns.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 3,
+        "top_values": [
+          {
+            "value": "Credit Card",
+            "count": 81,
+            "percentage": 54.0
+          },
+          {
+            "value": "PayPal",
+            "count": 47,
+            "percentage": 31.333333333333336
+          },
+          {
+            "value": "Debit Card",
+            "count": 22,
+            "percentage": 14.666666666666666
+          }
+        ],
+        "distribution_balance": "balanced"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 3,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "Credit Card",
+        "Debit Card",
+        "Credit Card",
+        "PayPal",
+        "Credit Card"
+      ],
+      "typical_use_cases": [
+        "Analyzing customer preferences to tailor marketing campaigns for specific payment methods.",
+        "Evaluating the impact of payment method choices on overall sales and revenue.",
+        "Identifying potential areas for improving payment processing efficiency based on the most commonly used methods."
+      ],
+      "column_classification": "attribute",
+      "related_columns": []
+    },
+    {
+      "column_name": "order_status",
+      "friendly_name": "Order Status",
+      "data_type": "categorical",
+      "description": "This column indicates the current status of each order within the dataset. It categorizes orders into three distinct statuses: Completed, Pending, and Cancelled, allowing for easy tracking of order fulfillment.",
+      "business_meaning": "Understanding order status is crucial for managing customer expectations and operational efficiency. High completion rates suggest effective order processing, while pending or cancelled orders may indicate issues that need addressing, impacting customer satisfaction and revenue.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "unique_count": 3,
+        "top_values": [
+          {
+            "value": "Completed",
+            "count": 133,
+            "percentage": 88.66666666666667
+          },
+          {
+            "value": "Pending",
+            "count": 12,
+            "percentage": 8.0
+          },
+          {
+            "value": "Cancelled",
+            "count": 5,
+            "percentage": 3.3333333333333335
+          }
+        ],
+        "distribution_balance": "skewed"
+      },
+      "data_quality": {
+        "missing_percentage": 0.0,
+        "unique_count": 3,
+        "quality_score": 100.0
+      },
+      "sample_values": [
+        "Completed",
+        "Pending",
+        "Completed",
+        "Completed",
+        "Completed"
+      ],
+      "typical_use_cases": [
+        "Monitoring overall order fulfillment rates to assess operational performance.",
+        "Identifying trends in order cancellations to improve product offerings or customer service.",
+        "Segmenting customer communications based on order status to enhance customer engagement."
+      ],
+      "column_classification": "attribute",
+      "related_columns": [
+        "order_id",
+        "order_date"
+      ]
+    },
+    {
+      "column_name": "notes",
+      "friendly_name": "Order Notes",
+      "data_type": "categorical",
+      "description": "This column captures additional notes related to customer orders, providing insights into specific requests or issues associated with each order. It contains a variety of customer comments, though the majority of entries are missing, indicating limited usage or data collection challenges.",
+      "business_meaning": "Understanding customer notes can enhance service quality and customer satisfaction by addressing specific requests or concerns. However, the high percentage of missing values suggests that this information may not be consistently recorded, limiting its effectiveness in decision-making.",
+      "statistics": {
+        "count": 150,
+        "missing_count": 129,
+        "missing_percentage": 86.0,
+        "unique_count": 21,
+        "top_values": [
+          {
+            "value": "Customer requested gift wrapping",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Holiday sale purchase",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Payment declined",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "High-value order",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Business purchase",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Stock unavailable",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Premium product",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Changed delivery address issue",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "Book club order",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          },
+          {
+            "value": "First-time buyer",
+            "count": 1,
+            "percentage": 0.6666666666666667
+          }
+        ],
+        "distribution_balance": "balanced"
+      },
+      "data_quality": {
+        "missing_percentage": 86.0,
+        "unique_count": 21,
+        "quality_score": 70.0
+      },
+      "sample_values": [
+        "Customer requested gift wrapping",
+        "Customer requested gift wrapping",
+        "Business purchase",
+        "Premium product",
+        "Express shipping requested"
+      ],
+      "typical_use_cases": [
+        "Use case 1: Identifying common customer requests, such as gift wrapping or express shipping, to tailor marketing strategies.",
+        "Use case 2: Analyzing notes to improve customer service responses and resolve issues like payment declines more effectively.",
+        "Use case 3: Tracking special order types, such as high-value or business purchases, to enhance inventory and sales strategies."
+      ],
+      "column_classification": "attribute",
+      "related_columns": []
+    }
+  ],
+  "relationships": [
+    {
+      "type": "column_group",
+      "pattern": "customer",
+      "columns": [
+        "customer_id",
+        "customer_email"
+      ]
+    },
+    {
+      "type": "column_group",
+      "pattern": "product",
+      "columns": [
+        "product_id",
+        "product_category"
+      ]
+    },
+    {
+      "type": "column_group",
+      "pattern": "order",
+      "columns": [
+        "order_id",
+        "order_date",
+        "order_status"
+      ]
+    },
+    {
+      "type": "derived_column",
+      "column": "total_amount",
+      "formula": "quantity * unit_price",
+      "confidence": 0.95
+    },
+    {
+      "type": "derived_column",
+      "column": "total_amount",
+      "formula": "unit_price * quantity",
+      "confidence": 0.95
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "order_id",
+      "child_column": "customer_id"
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "order_id",
+      "child_column": "order_date"
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "order_id",
+      "child_column": "product_id"
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "order_id",
+      "child_column": "product_category"
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "order_id",
+      "child_column": "quantity"
+    },
+    {
+      "type": "hierarchy",
+      "parent_column": "product_id",
+      "child_column": "product_category"
+    }
+  ],
+  "summary": {
+    "total_columns_analyzed": 14,
+    "high_quality_columns": 13,
+    "columns_with_issues": 0,
+    "detected_relationships": 11
+  }
+}

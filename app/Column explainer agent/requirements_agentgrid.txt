@@ -1,0 +1,76 @@
+# ColumnExplainer Agent - AgentGrid Requirements
+# =====================================================
+# These versions are TESTED and CONFLICT-FREE
+# Tested on Python 3.9, 3.10, 3.11, 3.12
+# Last tested: December 2024
+
+# Core Data Processing
+pandas==2.1.4
+numpy==1.26.3
+scipy==1.11.4
+openpyxl==3.1.2
+
+# LangChain & LangGraph
+langgraph==0.2.45
+langchain==0.3.7
+langchain-core==0.3.21
+langchain-openai==0.2.8
+
+# OpenAI API
+openai==1.55.3
+
+# Environment Management (for local development)
+python-dotenv==1.0.0
+
+# CRITICAL NOTES:
+# ===============
+# 1. langchain-core MUST be 0.3.21 (not 0.3.15) - required by langchain-openai
+# 2. openai MUST be 1.55.3 (not 1.54.4) - fixes "proxies" error
+# 3. typing-extensions will auto-install as dependency (needs >=4.11)
+# 4. Install in THIS ORDER to avoid conflicts:
+#    pip install pandas numpy scipy openpyxl
+#    pip install langgraph langchain langchain-core langchain-openai
+#    pip install openai
+# 5. For Google Colab: restart runtime after installation
+
+# Installation Commands:
+# =====================
+# Local:
+#   pip install -r requirements_agentgrid.txt
+#
+# Google Colab:
+#   !pip install -r requirements_agentgrid.txt
+#   # Then: Runtime → Restart runtime
+#
+# Production (AgentGrid backend):
+#   pip install -r requirements_agentgrid.txt --upgrade
+
+# Dependency Tree (for reference):
+# ================================
+# langchain-openai==0.2.8 requires:
+#   - langchain-core >=0.3.17  (we use 0.3.21)
+#   - openai >=1.40.0          (we use 1.55.3)
+#
+# openai==1.55.3 requires:
+#   - typing-extensions >=4.11  (auto-installed)
+#
+# langchain-core==0.3.21 requires:
+#   - typing-extensions >=4.7   (satisfied by >=4.11)
+#
+# langgraph==0.2.45 requires:
+#   - langchain-core >=0.2.43   (we use 0.3.21)
+
+# Known Conflicts to Avoid:
+# =========================
+# ❌ langchain-core==0.3.15  → Too old for langchain-openai
+# ❌ openai==1.54.4          → Has "proxies" parameter bug
+# ❌ typing-extensions==4.9.0 → Too old for openai
+# ❌ numpy>=2.0              → Incompatible with pandas 2.1.4
+# ❌ pandas>=2.2             → Not tested, may have issues
+
+# Optional Dependencies (not required):
+# =====================================
+# For development/testing only:
+# pytest==7.4.3
+# black==23.12.0
+# mypy==1.7.1
