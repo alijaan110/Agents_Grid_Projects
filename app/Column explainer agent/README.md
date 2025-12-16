@@ -208,7 +208,32 @@ START
 
 ```python
 # Run this in the first cell
-!pip install -q pandas numpy scipy openpyxl langgraph langchain langchain-core langchain-openai openai python-dotenv
+#!pip install -q pandas numpy scipy openpyxl langgraph langchain langchain-core langchain-openai openai python-dotenv
+!pip install -r requirements.txt
+#required packages
+# ColumnExplainer Agent - Requirements
+# Python 3.9+
+
+# Core Data Processing
+pandas==2.1.4
+numpy==1.26.3
+scipy==1.11.4
+openpyxl==3.1.2  # For Excel file support
+
+# LangGraph and LangChain
+langgraph==0.2.45
+langchain==0.3.7
+langchain-core==0.3.21
+langchain-openai==0.2.8
+
+# OpenAI
+#openai==1.54.4
+openai==1.55.3
+# Environment Management
+python-dotenv==1.0.0
+
+# Type Hints Support (for Python <3.11)
+typing-extensions>=4.11
 ```
 
 #### Step 3: Add OpenAI API Key
